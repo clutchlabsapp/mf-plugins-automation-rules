@@ -5,10 +5,6 @@ record or send an email. For example: when a gift over $500 arrives, create a
 task to thank the donor. Rules work on any object an administrator chooses,
 custom ones included.
 
-This branch was started from the [Grant Tracking](https://github.com/clutchlabsapp/mf-plugins-grants)
-sample. A repository can hold only one plugin, so don't merge it into that
-plugin's `main`, or tag a release from it there.
-
 ## Setting it up
 
 1. In **Setup › Plugins**, turn the plugin on.
