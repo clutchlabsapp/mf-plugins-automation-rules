@@ -1,0 +1,46 @@
+{
+  "apiName": "automation__rule",
+  "label": "Rule record",
+  "labelPlural": "Rule records",
+  "nameField": "name",
+  "fields": [
+    { "apiName": "name", "label": "Name", "type": "text", "required": true },
+    { "apiName": "active", "label": "On", "type": "checkbox" },
+    { "apiName": "object", "label": "Object", "type": "text", "required": true },
+    {
+      "apiName": "trigger", "label": "When", "type": "picklist", "required": true,
+      "picklistValues": [
+        { "value": "created", "label": "Added", "active": true },
+        { "value": "changed", "label": "Changed", "active": true },
+        { "value": "saved", "label": "Added or changed", "active": true }
+      ]
+    },
+    {
+      "apiName": "conditions", "label": "Only if", "type": "repeat",
+      "fields": [
+        { "apiName": "field", "label": "Field", "type": "text", "required": true },
+        { "apiName": "op", "label": "Test", "type": "text", "required": true },
+        { "apiName": "value", "label": "Value", "type": "text" }
+      ]
+    },
+    {
+      "apiName": "action", "label": "Then", "type": "picklist", "required": true,
+      "picklistValues": [
+        { "value": "create", "label": "Create a record", "active": true },
+        { "value": "update", "label": "Update the record", "active": true },
+        { "value": "email", "label": "Send an email", "active": true }
+      ]
+    },
+    { "apiName": "target", "label": "Object to create", "type": "text" },
+    {
+      "apiName": "values", "label": "Values to set", "type": "repeat",
+      "fields": [
+        { "apiName": "field", "label": "Field", "type": "text", "required": true },
+        { "apiName": "value", "label": "Value", "type": "textarea" }
+      ]
+    },
+    { "apiName": "emailTo", "label": "Email to", "type": "text" },
+    { "apiName": "emailSubject", "label": "Email subject", "type": "text" },
+    { "apiName": "emailBody", "label": "Email message", "type": "textarea" }
+  ]
+}

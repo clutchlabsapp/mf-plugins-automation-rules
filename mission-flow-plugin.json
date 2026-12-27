@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "automation",
+  "name": "Automation Rules",
+  "version": "1.0.0",
+  "description": "Rules that create a record, update a record or send an email when a record is added or changed.",
+  "author": "MissionFlow",
+  "minMissionFlowVersion": "v2026.12.26",
+  "permissions": ["email.send"],
+  "setup": {
+    "objects": ["objects/rule.json"]
+  },
+  "logic": {
+    "entry": "logic/index.ts",
+    "beforeSave": ["automation__rule"],
+    "events": ["*"]
+  },
+  "screens": [
+    { "id": "rules", "title": "Automation rules" }
+  ]
+}
